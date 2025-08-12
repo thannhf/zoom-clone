@@ -15,12 +15,12 @@ bun dev
 ```
 
 # tech:
-Next.js
-TypeScript
-Clerk
-getstream
-shadcn
-Tailwind CSS
+- Next.js
+- TypeScript
+- Clerk
+- getstream
+- shadcn
+- Tailwind CSS
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
